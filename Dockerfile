@@ -1,3 +1,4 @@
+ARG BUILD_FROM="ghcr.io/home-assistant/amd64-base:latest"
 FROM ghcr.io/dwyschka/hsp-mqtt-bridge:main AS hsp
 
 ARG BUILD_FROM

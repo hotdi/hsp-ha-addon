@@ -1,6 +1,6 @@
-ARG BUILD_FROM
 FROM ghcr.io/dwyschka/hsp-mqtt-bridge:main AS hsp
 
+ARG BUILD_FROM
 FROM $BUILD_FROM
 
 COPY --from=hsp /bin/hsp-stove /bin/hsp-stove
